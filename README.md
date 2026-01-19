@@ -2,6 +2,41 @@
 
 A modern, responsive portfolio built with vanilla HTML, CSS, and JavaScript. It includes a polished hero, About, Skills, Projects (with filtering), Contact (social links), dark mode, a loader, scroll indicators, lazy‑loaded images, and a mobile right‑side drawer menu.
 
+🌐 **Live Site:** [https://YOUR_USERNAME.github.io/My-portfolio-](https://YOUR_USERNAME.github.io/My-portfolio-)
+
+---
+
+## 🚀 CI/CD: Auto-Deploy with GitHub Actions
+
+This project uses **GitHub Actions** to automatically deploy to **GitHub Pages** whenever you push to the `main` branch.
+
+### Setup Instructions (One-time)
+
+1. **Push your code to GitHub:**
+   ```bash
+   git add .
+   git commit -m "Add GitHub Actions workflow"
+   git push origin main
+   ```
+
+2. **Enable GitHub Pages:**
+   - Go to your repo on GitHub
+   - Click **Settings** → **Pages** (left sidebar)
+   - Under **Source**, select **GitHub Actions**
+   - Save
+
+3. **Done!** 🎉 Every push to `main` will auto-deploy your site.
+
+### How it works
+
+```
+Push to main → GitHub Actions triggers → Site deployed to GitHub Pages
+```
+
+The workflow file is at `.github/workflows/deploy.yml`
+
+---
+
 ## Quick start
 
 - Open the project folder and launch the site:
